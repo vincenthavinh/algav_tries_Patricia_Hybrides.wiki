@@ -31,8 +31,8 @@ Le langage choisi est Java. Cependant, il a été décidé d’ignorer certains 
 
 Primitives implémentées :  
  
-void ajout (String mot)  
-boolean recherche (String mot)  
-boolean suppression (String mot)  
-int comptageMots ()  
-List<String> listeMots ()  
+void **ajout** (String mot)  
+boolean **recherche** (String mot)  
+boolean **suppression** (String mot)  
+int **comptageMots** ()  
+List<String> **listeMots** ()  
