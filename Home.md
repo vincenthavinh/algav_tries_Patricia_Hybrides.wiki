@@ -11,6 +11,7 @@ Chacun permet à sa façon d’éviter de stocker plusieurs fois les mêmes donn
 
 # Le Trie Patricia
 
+![affichage console d'un trie patricia](algav_tries_Patricia_Hybrides/media-20171222.png)
 _NB : Le symbole spécial représente le char de Fin de mot_
 
 Structure :  
