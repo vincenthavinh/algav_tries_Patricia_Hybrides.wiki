@@ -24,4 +24,13 @@ Structure :
 `}`  
 `Patricicia {`  
 `	Noeud racine;`  
-`}`  
+`}`
+
+# Trie Patricia : Implémentation 
+Le langage choisi est Java. Cependant, il a été décidé d’ignorer certains paradigmes propres à Java, pour une plus grande clarté du code. Par exemple, les variables de la classes Noeud sont déclarées publiques pour pouvoir se passe de getter/setter.
+Primitives implémentées : 
+void ajout (String mot)
+boolean recherche (String mot)
+boolean suppression (String mot)
+int comptageMots ()
+List<String> listeMots ()
