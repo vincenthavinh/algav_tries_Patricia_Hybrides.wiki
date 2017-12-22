@@ -12,11 +12,11 @@ Chacun permet à sa façon d’éviter de stocker plusieurs fois les mêmes donn
 # Le Trie Patricia
 
 Structure : 
-> Noeud {*
-> StringBuilder arcParent;
-> Noeud [tailleAlphabet] fils;
-> }
-> Patricicia {
-> Noeud racine;
-> }
+> Noeud {<br />
+> StringBuilder arcParent;<br />
+> Noeud [tailleAlphabet] fils;<br />
+> }<br />
+> Patricicia {<br />
+> Noeud racine;<br />
+> }<br />
 NB : Le symbole représente le char de Fin de mot
