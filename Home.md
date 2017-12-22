@@ -2,11 +2,11 @@
 
 L’objectif est d’implémenter deux structures de données pour réaliser un
 dictionnaire de mot :
-- Le trie Patricia. C’est un trie compacte qui fusionne les noeuds n’ayant pas de
-frères avec leur noeud parent.
-- Le trie Hybride. C’est un arbre ternaire dont chaque noeud pointe vers son
-noeud frère inférieur, supérieur, et vers son noeud fils.
-Chacun permet à sa façon d’éviter de stocker plusieurs fois les mêmes données 
+* Le **trie Patricia**. C’est un trie compacte qui fusionne les noeuds n’ayant pas de
+* frères avec leur noeud parent.
+* Le **trie Hybride**. C’est un arbre ternaire dont chaque noeud pointe vers son
+* noeud frère inférieur, supérieur, et vers son noeud fils.
+* Chacun permet à sa façon d’éviter de stocker plusieurs fois les mêmes données 
 
 
 # Le Trie Patricia
@@ -41,6 +41,6 @@ List<String> **listeMots** ()
 
 3 classes du package test permettent d’utiliser le code fourni :
 
-* Brouillon.java, testant les fonctionnalités sur l’exemple de base.
-* BrouillonShakespeare.java, testant les fonctionnalités avancée sur hamlet.txt
-* MesureTemps.java mesurant le temps moyen pour ajouter, rechercher et supprimer un mot pour tous les textes fournis.
+* _Brouillon.java_, testant les fonctionnalités sur l’exemple de base.
+* _BrouillonShakespeare.java_, testant les fonctionnalités avancée sur hamlet.txt
+* _MesureTemps.java_, mesurant le temps moyen pour ajouter, rechercher et supprimer un mot pour tous les textes fournis.
