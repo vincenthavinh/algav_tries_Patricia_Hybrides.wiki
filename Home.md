@@ -13,7 +13,7 @@ Chacun permet à sa façon d’éviter de stocker plusieurs fois les mêmes donn
 
 Structure :  
 `Noeud {`  
-`   StringBuilder arcParent;`  
+   `StringBuilder arcParent;`  
 `	Noeud [tailleAlphabet] fils;`  
 `}`  
 `Patricicia {`  
