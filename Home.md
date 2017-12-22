@@ -13,7 +13,9 @@ Chacun permet à sa façon d’éviter de stocker plusieurs fois les mêmes donn
 
 ![affichage console d'un trie patricia](https://github.com/vincenthavinh/algav_tries_Patricia_Hybrides/blob/master/media-20171222.png)
 
-_NB : Le symbole spécial représente le char de Fin de mot_
+_NB : Dans cet affichage, les pointeurs vers null de chaque tableau de fils ne sont pas représentés,
+les {} indiquent le tableau de fils du noeud.
+Le symbole spécial représente le char de Fin de mot_
 
 Structure :  
 `Noeud {`  
