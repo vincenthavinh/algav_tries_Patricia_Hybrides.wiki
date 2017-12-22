@@ -36,3 +36,11 @@ boolean **recherche** (String mot)
 boolean **suppression** (String mot)  
 int **comptageMots** ()  
 List<String> **listeMots** ()  
+
+# Utilisation du code fourni
+
+3 classes du package test permettent d’utiliser le code fourni :
+
+* Brouillon.java, testant les fonctionnalités sur l’exemple de base.
+* BrouillonShakespeare.java, testant les fonctionnalités avancée sur hamlet.txt
+* MesureTemps.java mesurant le temps moyen pour ajouter, rechercher et supprimer un mot pour tous les textes fournis.
