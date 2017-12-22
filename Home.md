@@ -12,7 +12,7 @@ Chacun permet à sa façon d’éviter de stocker plusieurs fois les mêmes donn
 # Le Trie Patricia
 
 Structure : 
-> Noeud {
+> Noeud {*
 > StringBuilder arcParent;
 > Noeud [tailleAlphabet] fils;
 > }
