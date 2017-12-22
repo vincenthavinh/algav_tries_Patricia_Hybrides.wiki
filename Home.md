@@ -11,6 +11,8 @@ Chacun permet à sa façon d’éviter de stocker plusieurs fois les mêmes donn
 
 # Le Trie Patricia
 
+_NB : Le symbole spécial représente le char de Fin de mot_
+
 Structure :  
 `Noeud {`  
    `StringBuilder arcParent;`  
@@ -19,4 +21,3 @@ Structure :
 `Patricicia {`  
 `	Noeud racine;`  
 `}`  
-NB : Le symbole représente le char de Fin de mot
