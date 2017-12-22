@@ -7,3 +7,16 @@ frères avec leur noeud parent.
 - Le trie Hybride. C’est un arbre ternaire dont chaque noeud pointe vers son
 noeud frère inférieur, supérieur, et vers son noeud fils.
 Chacun permet à sa façon d’éviter de stocker plusieurs fois les mêmes données 
+
+
+# Le Trie Patricia
+
+Structure :
+Noeud {
+StringBuilder arcParent;
+Noeud [tailleAlphabet] fils;
+}
+Patricicia {
+Noeud racine;
+}
+NB : Le symbole représente le char de Fin de mot
